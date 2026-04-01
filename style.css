@@ -1,0 +1,79 @@
+.profile{
+    height: 100px;
+    width: 100px;
+    background-color:#cfd1ff;
+    border-radius: 50%;
+    justify-content: center;
+}
+
+#nav{
+    margin: 0;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: #cfd1ff;
+}
+.profile h1{
+    text-align: center;
+    padding-top: 0.5rem;
+    color: white;
+}
+.box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 4rem auto;
+    border: 1px black solid;
+    width: fit-content;
+    padding: 10px;
+}
+.box h5{
+    color: #2b2a2a;
+    font-family: 'Times New Roman', Times, serif;
+}
+.langs{
+    margin-top: 30px;
+    display: flex;
+    flex-direction: row;
+    column-gap: 15px;
+}
+#l1{
+    background-color: aquamarine;
+    text-align: center;
+}
+#l2{
+    background-color: pink;
+    text-align: center;
+}
+#l3{
+    background-color: gold;
+    text-align: center;
+}
+#l1, #l2, #l3{
+    padding: 10px;
+    height: auto;
+    width: auto;
+    font-size: small;
+    border-radius: 999px;
+}
+.buttons{
+    margin-top: 15px;
+    display: flex;
+    flex-direction: row;
+    column-gap: 10px;
+}
+#b1 button{
+    border: 2px black solid;
+    border-radius: 999px;
+    background-color: pink;
+    transition: all 0.5s ease-in 0s;
+}
+#b2 button{
+    background-color: #00046b;
+    color: white;
+    border-radius: 999px;
+}
+#b1 button:active{
+    background-color: aquamarine;
+    transform: skew(45deg);
+}
